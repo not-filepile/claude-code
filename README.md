@@ -20,6 +20,17 @@ npm install -g @anthropic-ai/claude-code
 
 2. Navigate to your project directory and run `claude`.
 
+## Troubleshooting
+
+### Korean/CJK Input Issues (한글 입력 문제)
+
+If you experience issues with Korean, Chinese, or Japanese input (characters not composing correctly), see our detailed guides:
+
+- [Korean Input Fix Guide](./docs/KOREAN_INPUT_FIX.md) (English)
+- [한글 입력 문제 해결 가이드](./docs/KOREAN_INPUT_FIX_KO.md) (한국어)
+
+Quick check: Run `./scripts/check-korean-input.sh` to diagnose your environment.
+
 ## Plugins
 
 This repository includes several Claude Code plugins that extend functionality with custom commands and agents. See the [plugins directory](./plugins/README.md) for detailed documentation on available plugins.
